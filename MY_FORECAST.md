@@ -1,0 +1,3 @@
+# My Forecast: Religion in Germany, 2036
+
+I think that religiosity in Germany may decrease slightly by 2036, but I do not expect any dramatic changes. People will continue to believe in God despite the development of technology and changes in society. For some people, religion will remain an important part of life, while for others it will be mainly connected with traditions and cultural identity. I do not expect religion to become significantly more popular or to experience major institutional expansion. However, I think that religion will continue to exist and may gradually change its forms and directions. I expect the frequency of religious service attendance to remain approximately at the same level.
