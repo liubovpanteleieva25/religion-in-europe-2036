@@ -2,9 +2,9 @@
 
 ## Project Overview
 
-This project examines changes in religious beliefs, religious affiliation, and religious practice in Germany and develops forecasts for 2036.
+This project examines changes in religious beliefs, religious affiliation, and religious practice in Germany and develops model-based forecasts for 2036.
 
-The analysis is based on data from the World Values Survey (WVS) Trend File, Version 4.1, covering survey waves from 1981 to 2022.
+The analysis is based on data from the World Values Survey (WVS) Trend File, Version 4.1. It uses German survey data from four waves: 1997, 2006, 2013, and 2018.
 
 ## Research Questions
 
@@ -20,7 +20,8 @@ The analysis examines differences between birth cohorts and changes across surve
 
 - **Country:** Germany (DEU)
 - **Survey waves:** 1997, 2006, 2013, 2018
-- **Birth cohorts:** 1930s, 1940s, 1950s, 1960s, 1970s
+- **Forecasting cohorts:** 1930–1939, 1940–1949, 1950–1959, 1960–1969, 1970–1979, 1980–1989
+- **Descriptive analysis:** also includes the 1990–1999 cohort
 - **Data source:** World Values Survey Trend File, Version 4.1
 
 The analysis uses the following variables:
@@ -29,33 +30,8 @@ The analysis uses the following variables:
 - `F025` – religious denomination membership.
 - `F028` – attendance at religious services.
 - `X002` – year of birth.
+- `S017` – survey weight.
 
-Logistic regression models were used to estimate future values for 2036. A backcasting exercise was also conducted to evaluate forecast accuracy by comparing predicted values with historical observations.
+Weighted cohort-level percentages were calculated to examine changes in religiosity across survey waves. Logistic regression models with a quasibinomial family and logit link were used to estimate future values for 2036. The models include survey year and birth cohort as predictors.
 
-## Repository Contents
-
-| File | Description |
-|---|---|
-| `religion_analysis.R` | R script used for data processing, analysis, forecasting, and visualisation. |
-| `believing_forecast.png` | Forecast chart for religious beliefs. |
-| `belonging_forecast.png` | Forecast chart for religious affiliation. |
-| `practice_forecast.png` | Forecast chart for religious practice. |
-| `SCENARIO.md` | Description of a possible religious landscape in Germany in 2036. |
-| `MY_FORECAST.md` | Initial personal forecast written before the data analysis. |
-| `AI_log.md` | Documentation of AI assistance used during the project. |
-
-## Main Findings
-
-The forecasts suggest that religious affiliation may remain relatively high compared with religious practice. Religious self-identification and affiliation are expected to vary across birth cohorts, while regular attendance at religious services is projected to remain comparatively lower.
-
-The estimates include prediction intervals, reflecting uncertainty in the projections.
-
-## Limitations
-
-The forecasts are based on a limited number of survey waves and historical observations. They represent model-based projections rather than certain predictions of future behaviour. The results should therefore be interpreted with caution.
-
-## Data Source
-
-World Values Survey Association. *World Values Survey Trend File 1981–2022, Version 4.1.*
-
-Official website: https://www.worldvaluessurvey.org/
+A backcasting exercise was also conducted to evaluate forecast accuracy by comparing model estimates with historical observations. Approximate 95%
