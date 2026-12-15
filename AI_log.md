@@ -92,11 +92,11 @@ The final forecasting models used a quasibinomial distribution with a logit link
 
 Back-casting was used to assess how well the models reproduced historical observations. The average MAE across the validation results was approximately 6.49 percentage points.
 
-Approximate 95% confidence intervals were calculated for the estimated mean percentages. These intervals describe uncertainty in the model-based estimates and do not capture every possible source of future uncertainty.
+Approximate 95% confidence intervals were calculated for the model-based mean estimates using standard errors on the logit scale. These intervals describe uncertainty in the estimated mean percentages and should not be interpreted as prediction intervals for individual respondents. They also do not capture every possible source of future uncertainty.
 
 **Visualisation**
 
-ChatGPT provided R code for producing three graphs showing historical trends and forecasts to 2036 for Believing, Belonging and Practice. I ran the code in RStudio and saved the resulting graphs as PNG files.
+ChatGPT provided R code for producing three graphs showing the 2036 forecasts for Believing, Belonging and Practice across six birth cohorts. The graphs display predicted percentages and approximate 95% confidence intervals. I ran the code in RStudio and saved the resulting graphs as PNG files.
 
 **Interpretation**
 
@@ -117,6 +117,8 @@ I uploaded the project materials and checked that the files were available in th
 The downloaded dataset was examined in RStudio. I checked the country identifier, survey wave variable (S020), survey weight (S017) and variable labels and response categories for F034, F025 and F028.
 
 The German data contained four survey waves: 1997, 2006, 2013 and 2018.
+
+I also checked the dataset labels in RStudio: S003 identifies the country, S020 identifies the survey wave, and S017 is labelled as "Weight". Germany was selected using country code 276.
 
 The operational definitions were checked against the variable labels and response categories in the dataset:
 
